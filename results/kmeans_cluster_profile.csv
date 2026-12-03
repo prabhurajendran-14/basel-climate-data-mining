@@ -1,0 +1,4 @@
+cluster,days,Temperature (Mean),Relative Humidity (Mean),Sunshine Duration,Precipitation Total,Wind Speed (Mean)
+0,746,20.8,63.2,643.6,0.5,6.1
+1,409,8.0,76.5,132.5,4.4,15.1
+2,608,6.0,77.0,278.7,0.8,6.8

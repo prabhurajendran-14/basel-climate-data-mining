@@ -1,0 +1,62 @@
+{
+  "pca_explained_variance": [
+    0.383,
+    0.195
+  ],
+  "dbscan_eps": 0.4,
+  "clustering": {
+    "k-means (k=3)": {
+      "clusters": 3.0,
+      "noise_share": 0.0,
+      "silhouette": 0.451,
+      "davies_bouldin": 0.796,
+      "calinski_harabasz": 1876.334
+    },
+    "GMM (k=4)": {
+      "clusters": 4.0,
+      "noise_share": 0.0,
+      "silhouette": 0.441,
+      "davies_bouldin": 0.807,
+      "calinski_harabasz": 1833.189
+    },
+    "DBSCAN (eps=0.40)": {
+      "clusters": 2.0,
+      "noise_share": 0.038,
+      "silhouette": 0.483,
+      "davies_bouldin": 0.423,
+      "calinski_harabasz": 118.835
+    }
+  },
+  "classification": {
+    "SVM (RBF), 1 PCA component": {
+      "accuracy_mean": 0.9947,
+      "accuracy_sd": 0.0106,
+      "macro_f1_mean": 0.9946,
+      "folds": 50.0
+    },
+    "SVM (RBF), all features": {
+      "accuracy_mean": 0.9947,
+      "accuracy_sd": 0.0106,
+      "macro_f1_mean": 0.9946,
+      "folds": 50.0
+    },
+    "Logistic regression, 1 PCA component": {
+      "accuracy_mean": 0.9947,
+      "accuracy_sd": 0.0106,
+      "macro_f1_mean": 0.9946,
+      "folds": 50.0
+    },
+    "Logistic regression, area only": {
+      "accuracy_mean": 0.9947,
+      "accuracy_sd": 0.0106,
+      "macro_f1_mean": 0.9946,
+      "folds": 50.0
+    },
+    "Random forest, all features": {
+      "accuracy_mean": 0.9947,
+      "accuracy_sd": 0.0106,
+      "macro_f1_mean": 0.9946,
+      "folds": 50.0
+    }
+  }
+}

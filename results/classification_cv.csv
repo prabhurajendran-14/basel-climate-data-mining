@@ -1,0 +1,6 @@
+,accuracy_mean,accuracy_sd,macro_f1_mean,folds
+"SVM (RBF), 1 PCA component",0.9947,0.0106,0.9946,50.0
+"SVM (RBF), all features",0.9947,0.0106,0.9946,50.0
+"Logistic regression, 1 PCA component",0.9947,0.0106,0.9946,50.0
+"Logistic regression, area only",0.9947,0.0106,0.9946,50.0
+"Random forest, all features",0.9947,0.0106,0.9946,50.0
